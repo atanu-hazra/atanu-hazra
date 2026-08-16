@@ -1,4 +1,4 @@
-<h2 align="left">✨ Welcome</h2>
+<img width="460" height="460" alt="image" src="https://github.com/user-attachments/assets/0513530d-e454-4e4e-b8e8-f6dc49c68e34" /><h2 align="left">✨ Welcome</h2>
 
 ###
 
@@ -14,7 +14,7 @@
   <a href="https://www.linkedin.com/in/atanu-hazra/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo"  />
   </a>
-  <a href="https://mail.google.com/mail/u/0/?fs=1&to=imatanuhazra@gmail.com&tf=cm" target="_blank">
+  <a href="https://mail.google.com/mail/u/0/?fs=1&to=atanuhazra1008@gmail.com&tf=cm" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="gmail logo"  />
   </a>
 </div>

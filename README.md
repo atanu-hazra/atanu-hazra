@@ -1,4 +1,4 @@
-<img width="460" height="460" alt="image" src="https://github.com/user-attachments/assets/0513530d-e454-4e4e-b8e8-f6dc49c68e34" /><h2 align="left">✨ Welcome</h2>
+<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/0513530d-e454-4e4e-b8e8-f6dc49c68e34" /><h2 align="left">✨ Welcome</h2>
 
 ###
 
